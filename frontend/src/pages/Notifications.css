@@ -1,0 +1,259 @@
+
+.notifications-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 24px 60px;
+}
+
+/* Header */
+.notifications-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+}
+
+.notifications-header h1 {
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.notifications-header p {
+    margin: 0;
+    color: #dbeafe;
+    font-size: 15px;
+}
+
+.notifications-header > svg {
+    flex-shrink: 0;
+}
+
+.notifications-label {
+    color: #bfdbfe;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* Content Heading */
+.notifications-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.notifications-heading h2 {
+    margin: 0 0 7px;
+    color: #1e293b;
+    font-size: 23px;
+}
+
+.notifications-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Mark All Button */
+.mark-all-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.mark-all-button:hover {
+    background: #1d4ed8;
+}
+
+.mark-all-button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* Notification List */
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.notification-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: box-shadow 0.2s ease;
+}
+
+.notification-card:hover {
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.06);
+}
+
+.notification-card.unread {
+    border-left: 4px solid #2563eb;
+    background: #eff6ff;
+}
+
+/* Notification Icon */
+.notification-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+/* Notification Details */
+.notification-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-details h3 {
+    margin: 2px 0 8px;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+.notification-details p {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.notification-date {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Mark as Read */
+.notification-read-button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    padding: 8px 11px;
+    border: 1px solid #bfdbfe;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.notification-read-button:hover {
+    background: #dbeafe;
+}
+
+/* Empty and Loading States */
+.notifications-message,
+.notifications-error {
+    padding: 25px;
+    text-align: center;
+    color: #64748b;
+}
+
+.notifications-error {
+    color: #dc2626;
+}
+
+.notifications-empty {
+    padding: 55px 20px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 13px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.notifications-empty svg {
+    color: #2563eb;
+}
+
+.notifications-empty h3 {
+    margin: 15px 0 8px;
+    color: #1e293b;
+}
+
+.notifications-empty p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .notifications-page {
+        padding: 25px 16px 45px;
+    }
+
+    .notifications-header {
+        padding: 25px;
+    }
+
+    .notifications-header h1 {
+        font-size: 26px;
+    }
+
+    .notifications-heading {
+        align-items: flex-start;
+    }
+
+    .notification-card {
+        flex-wrap: wrap;
+    }
+
+    .notification-read-button {
+        margin-left: 62px;
+    }
+}
+
+@media (max-width: 480px) {
+    .notifications-header > svg {
+        width: 35px;
+        height: 35px;
+    }
+
+    .notifications-heading {
+        flex-direction: column;
+    }
+
+    .mark-all-button {
+        width: 100%;
+    }
+
+    .notification-card {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .notification-read-button {
+        margin-left: 57px;
+    }
+}

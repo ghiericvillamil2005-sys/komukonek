@@ -1,0 +1,239 @@
+
+.my-trainings-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 24px 60px;
+}
+
+.my-trainings-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+}
+
+.my-trainings-header h1 {
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.my-trainings-header p {
+    margin: 0;
+    color: #dbeafe;
+    font-size: 15px;
+}
+
+.my-trainings-header > svg {
+    flex-shrink: 0;
+}
+
+.my-trainings-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #bfdbfe;
+}
+
+.my-trainings-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.my-trainings-heading h2 {
+    margin: 0 0 7px;
+    color: #1e293b;
+    font-size: 23px;
+}
+
+.my-trainings-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.my-trainings-count {
+    padding: 9px 14px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.my-trainings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.my-training-card {
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.my-training-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+}
+
+.my-training-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.my-training-category {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.my-training-status {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.my-training-status.cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.my-training-status.attended {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.my-training-card h3 {
+    margin: 0 0 12px;
+    color: #1e293b;
+    font-size: 19px;
+}
+
+.my-training-description {
+    min-height: 45px;
+    margin: 0 0 20px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.my-training-details {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding-top: 17px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.my-training-details div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.my-training-details svg {
+    flex-shrink: 0;
+    color: #2563eb;
+}
+
+.my-training-footer {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.my-trainings-message,
+.my-trainings-error {
+    padding: 20px;
+    text-align: center;
+    color: #64748b;
+}
+
+.my-trainings-error {
+    color: #dc2626;
+}
+
+.my-trainings-empty {
+    padding: 55px 20px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 13px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.my-trainings-empty svg {
+    color: #2563eb;
+}
+
+.my-trainings-empty h3 {
+    margin: 15px 0 8px;
+    color: #1e293b;
+}
+
+.my-trainings-empty p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .my-trainings-page {
+        padding: 25px 16px 45px;
+    }
+
+    .my-trainings-header {
+        padding: 25px;
+    }
+
+    .my-trainings-header h1 {
+        font-size: 26px;
+    }
+
+    .my-trainings-heading {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .my-trainings-header > svg {
+        width: 35px;
+        height: 35px;
+    }
+
+    .my-trainings-heading {
+        flex-direction: column;
+    }
+
+    .my-trainings-grid {
+        grid-template-columns: 1fr;
+    }
+}

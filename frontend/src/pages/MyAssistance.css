@@ -1,0 +1,224 @@
+
+.my-assistance-page {
+    min-height: 100vh;
+    padding: 45px 6%;
+    background: #f5f8ff;
+}
+
+.my-assistance-header {
+    margin-bottom: 35px;
+}
+
+.my-assistance-header p {
+    margin-bottom: 10px;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.my-assistance-header h1 {
+    margin: 0 0 12px;
+    color: #172554;
+    font-size: 34px;
+    font-weight: 750;
+}
+
+.my-assistance-header span {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.my-assistance-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #e5eaf5;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+}
+
+.my-assistance-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+    color: #2563eb;
+}
+
+.my-assistance-title h2 {
+    margin: 0 0 5px;
+    color: #172554;
+    font-size: 21px;
+}
+
+.my-assistance-title p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.my-assistance-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.my-assistance-card {
+    padding: 23px;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.my-assistance-card:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 5px 18px rgba(37, 99, 235, 0.07);
+}
+
+.my-assistance-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 13px;
+}
+
+.my-assistance-card-top h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 18px;
+}
+
+.my-assistance-status {
+    flex-shrink: 0;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.my-assistance-status.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.my-assistance-status.matched {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.my-assistance-status.in-progress {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.my-assistance-status.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.my-assistance-status.cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.my-assistance-description {
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.my-assistance-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.my-assistance-details span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.my-assistance-volunteer {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px;
+    border-radius: 9px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.my-assistance-date {
+    margin-top: 15px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.my-assistance-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 55px 20px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+.my-assistance-empty h3 {
+    margin: 0;
+    color: #334155;
+}
+
+.my-assistance-empty p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.my-assistance-error {
+    padding: 14px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .my-assistance-page {
+        padding: 30px 4%;
+    }
+
+    .my-assistance-header h1 {
+        font-size: 27px;
+    }
+
+    .my-assistance-container {
+        padding: 20px 15px;
+    }
+
+    .my-assistance-card {
+        padding: 18px;
+    }
+
+    .my-assistance-card-top {
+        flex-direction: column;
+    }
+
+    .my-assistance-details {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
